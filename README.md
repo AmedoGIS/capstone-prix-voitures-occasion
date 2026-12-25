@@ -4,7 +4,6 @@ Projet Data Science / SIG — EHTP, 2ᵉ année GIS Sujet n°1 du Capstone Proje
 Réalisé par : 
   **Équipe :** Ahmed Riyad Salghi, Elardi Hind, El ghabri Hassnae
 
-Prédiction du prix des voitures d'occasion au Maroc (MAD) à partir des annonces Avito scrapées, avec carte choroplèthe régionale et carte des points de vente. Démarche CRISP-DM en 6 phases, méthodologie des chapitres 1 à 6 du cours `dsFadel_cours`.
 
 **Application déployée :** [https://capstone-prix-voitures-occasion-bkfbxyocqqmhsurb6dc7mz.streamlit.app](https://capstone-prix-voitures-occasion-bkfbxyocqqmhsurb6dc7mz.streamlit.app) — voir [Déploiement](#déploiement).
 

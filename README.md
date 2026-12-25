@@ -6,6 +6,8 @@ Prédiction du prix des voitures d'occasion au Maroc (MAD) à partir des annonce
 
 **Application (lien à compléter après déploiement) :** `https://[votre-app].streamlit.app` — voir [Déploiement](#déploiement).
 
+**Rapport académique (PDF) :** [docs/Rapport_Plateforme_estimation_prix_voitures_occasion.pdf](docs/Rapport_Plateforme_estimation_prix_voitures_occasion.pdf)
+
 > Équipe : **Ahmed Riyad Salghi, Elardi Hind, El Ghabri Hassnae**. Dépôt : https://github.com/AmedoGIS/capstone-prix-voitures-occasion — lien transmis via Teams à `fadil@ehtp.ac.ma` avant le 12/12/2026 (consigne du capstone).
 
 ## Nouveautés V4.0 (25/12/2026, audit qualité et amélioration continue)

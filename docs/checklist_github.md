@@ -8,8 +8,8 @@
 
 ## Avant le dépôt
 
-- [ ] Dépôt GitHub créé (à faire par l'équipe : `git init` + commit avec votre identité Git, puis push sur github.com — hors périmètre de la passe locale d'audit).
-- [ ] Description du dépôt remplie (texte prêt dans le README en tête de dépôt).
+- [x] Dépôt GitHub créé (à faire par l'équipe : `git init` + commit avec votre identité Git, puis push sur github.com — hors périmètre de la passe locale d'audit).
+- [x] Description du dépôt remplie (texte prêt dans le README en tête de dépôt).
 - [x] README.md à la racine : présentation, nouveautés V3.1, installation, lancement, structure.
 - [x] `.gitignore` configuré (Python, `__pycache__`, `.venv`, logs, lots bruts volumineux ; `audit/` à exclure du premier commit).
 - [x] `requirements.txt` épinglé + `requirements-api.txt` minimal (API).

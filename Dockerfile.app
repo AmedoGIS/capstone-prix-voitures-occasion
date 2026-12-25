@@ -1,4 +1,4 @@
-# Application Streamlit (chapitre 6 du cours) — build : docker build -f Dockerfile.app -t prix-voitures-app:4.0 .
+# Application Streamlit — build : docker build -f Dockerfile.app -t prix-voitures-app:4.0 .
 # V4 : l'app est autonome ; tous ses artefacts (données, modèle, métriques,
 # calibration, figures) sont dans app/ (voir scripts/sync_app_copies.py) ; seul config.yaml
 # est copié depuis la racine.

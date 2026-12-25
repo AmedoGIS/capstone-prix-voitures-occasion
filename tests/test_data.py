@@ -1,4 +1,4 @@
-"""Tests de qualité des données V2 (chapitres 3-4 du cours).
+"""Tests de qualité des données V2.
 Vérifie le schéma structuré, les domaines métier (config.yaml) et les garde-fous
 anti-régression V1 : marques validées (peu de modalités), régions quasi complètes.
 """

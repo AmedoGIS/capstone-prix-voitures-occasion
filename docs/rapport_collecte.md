@@ -1,7 +1,7 @@
 # Rapport de collecte des données — V4.0 (25/12/2026)
 
 **Projet :** Estimation des prix des voitures d'occasion au Maroc (Avito) · **Cible :** prix en MAD
-**Méthodologie :** chap. 2 du cours (Data Collection) · **Jeu courant :** 50 023 lignes brutes, 252 lots, 48 416 annonces uniques, **36 258 lignes structurées × 18 colonnes**.
+**Méthodologie :** collecte des données (Data Collection) · **Jeu courant :** 50 023 lignes brutes, 252 lots, 48 416 annonces uniques, **36 258 lignes structurées × 18 colonnes**.
 
 ## 1. Source et mode de collecte
 

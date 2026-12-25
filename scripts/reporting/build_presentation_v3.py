@@ -22,7 +22,7 @@ SLIDES: list[tuple[str, list[str]]] = [
     ("Plateforme d'estimation des prix des voitures d'occasion — V3.1", [
         "Capstone Project Data Science / SIG — EHTP, 2ᵉ année GIS — Sujet n°1",
         "Prédiction du prix (MAD) par scraping des annonces Avito + carte régionale",
-        "Démarche CRISP-DM, chapitres 1 à 6 du cours",
+        "Démarche CRISP-DM",
         "V3.1 : modèle log1p + L1, split groupé, intervalle 80 % par bande de prix, 140 villes géocodées",
         "[Noms de l'équipe à compléter] — Dépôt Teams avant le 12/12/2026",
     ]),
@@ -47,7 +47,7 @@ SLIDES: list[tuple[str, list[str]]] = [
         "V3.1 : référentiel de 140 villes géocodées (99,4 % des annonces) ; le reste agrégé par région",
         "Features : annee, kilometrage, age_vehicule, km_par_an, marque, modele_norm, energie, boite_vitesses, region",
     ]),
-    ("4. Modélisation (Phase 4) — protocole ch. 5", [
+    ("4. Modélisation (Phase 4)", [
         "Split groupé 80/20 d'abord (quasi-doublons séparés : 0 groupe partagé) : 28 998 train / 7 260 hold-out",
         "CV GroupKFold 5 plis dans le train seul ; recherche aléatoire 8 tirages (CV 3 plis) ; hold-out scoré une fois",
         "CV train (MAE) : Baseline 98 708 · Ridge 68 920 · RandomForest 58 974 · HGB carré brut 59 914",
@@ -61,7 +61,7 @@ SLIDES: list[tuple[str, list[str]]] = [
         "Couverture par bande : 80,6 / 80,5 / 80,8 / 83,4 / 97,9 % ; 71 segments évalués",
         "Interprétation : importance par permutation (année > marque > boîte) + SHAP ; MAE ≈ 30 % du prix médian",
     ]),
-    ("6. Déploiement (Phase 6, ch. 6) — application V3.1", [
+    ("6. Déploiement (Phase 6) — application V3.1", [
         "Streamlit : 7 pages (routing st.navigation) — Accueil, Estimation, Carte régionale, Points de vente, Modèle, Données, Méthodologie",
         "App autonome (artefacts dans app/, synchronisés) ; graphiques Plotly ; cartes Leaflet + markercluster via st.iframe",
         "Estimation : prix + intervalle 80 % de la bande + couverture affichée + SHAP local + comparables réels",

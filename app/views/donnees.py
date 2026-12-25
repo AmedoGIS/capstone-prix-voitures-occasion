@@ -1,4 +1,4 @@
-"""Page Données — inventaire, qualité, distributions et exploration (chapitres 3-4)."""
+"""Page Données — inventaire, qualité, distributions et exploration."""
 
 import pandas as pd
 import streamlit as st

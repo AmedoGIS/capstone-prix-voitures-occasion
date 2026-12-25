@@ -1,5 +1,5 @@
 """
-API de prédiction FastAPI (chapitre 6 du cours : data product containerisé) — V4.0.
+API de prédiction FastAPI (data product containerisé) — V4.0.
 
 Endpoints :
   GET  /health   -> statut, modèle, versions, année de référence (healthcheck Docker)

@@ -6,12 +6,12 @@
 
 ## Avant le dépôt
 
-- [x] Dépôt GitHub créé (à faire par l'équipe : `git init` + commit avec votre identité Git, puis push sur github.com — hors périmètre de la passe locale d'audit).
+- [x] Dépôt GitHub créé (à faire par l'équipe : `git init` + commit avec votre identité Git, puis push sur github.com).
 - [x] Description du dépôt remplie (texte prêt dans le README en tête de dépôt).
 - [x] README.md à la racine : présentation, nouveautés V3.1, installation, lancement, structure.
-- [x] `.gitignore` configuré (Python, `__pycache__`, `.venv`, logs, lots bruts volumineux ; `audit/` à exclure du premier commit).
+- [x] `.gitignore` configuré (Python, `__pycache__`, `.venv`, logs, lots bruts volumineux).
 - [x] `requirements.txt` épinglé + `requirements-api.txt` minimal (API).
-- [x] Aucune donnée sensible / clé API / token ; `prompt.txt` et `.venv_install_v3.log` déplacés dans `_a_supprimer/` (exclus du dépôt).
+- [x] Aucune donnée sensible / clé API / token.
 
 ## Fichiers à inclure dans le dépôt
 
@@ -38,7 +38,7 @@
 - [ ] `cdp_visual_test.py` : script mis à jour (check `aucune_erreur_console` hors favicon, URLs des erreurs conservées) — **non rejoué** dans cette passe (Chromium non relancé) ; dernière exécution V3.0 : 11/11.
 - [x] Modèle charge et prédit (pytest + API `/predict` avec intervalle + `/regions` + 422/404 vérifiés).
 - [x] `pytest -q` : **115 passed** (dont parité app/API, âges 0/négatifs, marques préfixées, immutabilité des cartes, export JSON, synchronisation des copies app/, scraper).
-- [ ] `docker compose config` valide ; **build/up non exécuté** (démon Docker arrêté sur cette machine).
+- [ ] `docker compose config` valide ; **build/up non exécuté**.
 
 ## Livrables communiqués
   Lien URL du dépôt GitHub transmis (après push).

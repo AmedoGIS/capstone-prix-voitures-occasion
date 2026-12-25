@@ -1,4 +1,4 @@
-# API FastAPI (chapitre 6 du cours) — build : docker build -f Dockerfile.api -t prix-voitures-api:4.0 .
+# API FastAPI — build : docker build -f Dockerfile.api -t prix-voitures-api:4.0 .
 # V4 : dépendances minimales (requirements-api.txt) ; seul le module pur app/core/domain.py
 # est copié depuis app/ (aucune dépendance Streamlit) pour partager les règles d'inférence.
 # Fichiers requis par api/main.py : api/, app/core/domain.py, models/best_model.joblib,

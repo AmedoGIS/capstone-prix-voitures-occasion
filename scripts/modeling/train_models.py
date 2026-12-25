@@ -1,6 +1,6 @@
 """
 Entrainement et comparaison de modeles de regression (Phases 4-5, CRISP-DM).
-Protocole V3 (audit C3/D2/D5/D7) — conforme au chapitre 5 du cours :
+Protocole V3 (audit C3/D2/D5/D7) :
   1. SPLIT GROUPE train/test d'abord (80/20) : une annonce et ses quasi-doublons
      (meme sujet, meme prix, meme annee, meme kilometrage, meme ville) restent
      dans le meme pli — le test n'est touche qu'une fois, a la fin.

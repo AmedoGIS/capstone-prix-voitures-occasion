@@ -1,4 +1,4 @@
-"""Tests unitaires des fonctions de préparation V2 (chapitre 4 du cours)."""
+"""Tests unitaires des fonctions de préparation V2."""
 
 import importlib.util
 import sys

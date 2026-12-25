@@ -4,7 +4,7 @@ Idempotent : relancable, ecrase le fichier de sortie structure.
 Entrees : data/raw/lot_*.csv
 Sortie  : data/processed/voitures_propres.csv
 
-V2 (conforme au chapitre 4 du cours) :
+V2 :
 - seuils metier et annee de reference lus depuis config.yaml (plus de constantes en dur) ;
 - marque validee contre la liste des constructeurs connus (definition unique),
   variantes normalisees (Mercedes/Mercedes-Benz, Bmw/BMW, marques composees) ;

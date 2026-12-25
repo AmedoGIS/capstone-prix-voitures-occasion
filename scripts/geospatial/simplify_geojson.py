@@ -1,7 +1,7 @@
 """Allège app/maroc_regions.geojson (audit E4).
 
 Simplifie chaque polygone régional (tolerance ~500 m, topologie préservée) et arrondit
-les coordonnées à 4 décimales (~11 m). L'original complet est déplacé dans _a_supprimer/.
+les coordonnées à 4 décimales (~11 m). L'original complet est sauvegardé dans backup/.
 
 Lancement depuis la racine : python scripts/geospatial/simplify_geojson.py
 """
@@ -16,7 +16,7 @@ from shapely.geometry import mapping, shape
 
 ROOT = Path(__file__).resolve().parents[2]
 GEO = ROOT / "app" / "maroc_regions.geojson"
-BACKUP = ROOT / "_a_supprimer" / "maroc_regions_full.geojson"
+BACKUP = ROOT / "backup" / "maroc_regions_full.geojson"
 TOLERANCE = 0.005  # degrés (~500 m)
 
 

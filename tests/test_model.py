@@ -1,4 +1,4 @@
-"""Tests du modèle V3 (chapitres 5-6) : chargement, prédiction, gate qualité hold-out.
+"""Tests du modèle V3 : chargement, prédiction, gate qualité hold-out.
 
 Le split groupé est reproduit à l'identique de train_models.py (même population,
 même seed, même clé de groupe via scripts/common.py) : le modèle livré est ajusté

@@ -1,4 +1,4 @@
-"""Loader de configuration partagé (chapitre 6 du cours : config, pas de constantes en dur)."""
+"""Loader de configuration partagé (config, pas de constantes en dur)."""
 
 from pathlib import Path
 

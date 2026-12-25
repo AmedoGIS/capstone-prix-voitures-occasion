@@ -1,4 +1,4 @@
-# Déploiement local complet (chapitre 6) : API FastAPI (:8000) + Streamlit (:8501)
+# Déploiement complet : API FastAPI (:8000) + Streamlit (:8501)
 # Lancement : docker compose up --build   →  http://localhost:8501  (API : http://localhost:8000/docs)
 services:
   api:

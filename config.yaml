@@ -1,5 +1,5 @@
 # Configuration du projet — Plateforme d'estimation des prix des voitures d'occasion (Avito, Maroc)
-# Chapitre 6 du cours (Pr. Abdelhamid Fadel) : « config.yaml replaces constants in the code ».
+# Configuration centrale : « config.yaml replaces constants in the code ».
 # Paths, seuils, hyperparamètres et quality gate vivent ici ; jamais de secrets (variables d'environnement).
 # Ce fichier est lu par scripts/preprocessing/prepare_data.py et scripts/modeling/train_models.py.
 
@@ -40,7 +40,7 @@ model:
       random_state: 42
     ridge_alpha: 10.0
   # V3 (audit D2/D4) : architecture retenue par CV groupée sur le train seul
-  # (comparaison tracée dans audit/_exec/exp_model2.csv). Les hyperparamètres
+  # (comparaison tracée lors de l'audit). Les hyperparamètres
   # ci-dessus restent le point de départ ; la recherche aléatoire les ajuste
   # et le résultat final est consigné dans models/model_metadata.json (champ "search").
   target_transform: log1p          # cible modélisée en log1p(prix_mad), prédiction inversée par expm1

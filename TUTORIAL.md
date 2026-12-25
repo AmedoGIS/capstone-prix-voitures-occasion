@@ -6,7 +6,7 @@
 ## Installation
 
 ```bash
-cd "C:/Users/pc/Desktop/Projets/Data Science/Capstone v4"
+cd capstone-prix-voitures-occasion
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt

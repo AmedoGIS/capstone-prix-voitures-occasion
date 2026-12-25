@@ -25,7 +25,7 @@ Corrélations de Spearman avec `prix_mad` :
 
 1. **Cible très asymétrique** (skew 8,52, queue droite > 600 k MAD) → cible `log1p` et perte L1 retenues en CV (MAE CV 45 865 vs 58 798 sans log).
 2. **`age_vehicule` redondante** avec `annee` (colinéarité) : conservée mais à interpréter avec prudence (importance par permutation masquée par la colinéarité).
-3. **`ville` non retenue** comme feature (pas de gain en CV, testé dans `audit/_exec/exp_model2_out.txt`) ; `region` conservée pour la carte et le modèle.
+3. **`ville` non retenue** comme feature (pas de gain en CV) ; `region` conservée pour la carte et le modèle.
 4. **`modele_norm` bruité en V3.0** → nettoyage du parsing (1 336 modalités en V4, plus de tokens génériques isolés).
 5. **Quasi-doublons** fréquents (même sujet, prix, année, km, ville) → split groupé obligatoire (0 groupe partagé train/hold-out).
 

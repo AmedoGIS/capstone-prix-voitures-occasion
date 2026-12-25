@@ -33,7 +33,6 @@ Journal machine : `reports/preparation_rapport.json` (généré à chaque exécu
 
 - 0 téléphone restant (`telephones_restants: 0`), `region` manquante 191 (0,53 %), `marque` manquante 6 003 (16,6 %).
 - Oeuvres de préparation copiées dans `app/data/voitures_propres.csv` (même sha256, test `tests/test_sync.py`).
-- Fichiers de comparaison/audit : `audit/_exec/prepare_run.txt` (sortie console), `audit/AUDIT.md` (constats C1–C7).
 
 ## Limites
 

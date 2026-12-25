@@ -108,7 +108,7 @@ with col_d:
     )
     callout(
         f"Modèle livré : <strong>{F['model_name']}</strong> · "
-        "protocole ch. 5 : split groupé 80/20 d'abord (une annonce et ses quasi-doublons dans le même pli), "
+        "protocole : split groupé 80/20 d'abord (une annonce et ses quasi-doublons dans le même pli), "
         "CV groupée dans le train, hold-out scoré une seule fois. "
         f"Gain de MAE vs baseline : <strong>{gain:.0f} %</strong>.",
         kind="ok", title="Protocole d'évaluation", text_html=True,

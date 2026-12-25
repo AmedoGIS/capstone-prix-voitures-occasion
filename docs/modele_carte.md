@@ -1,7 +1,7 @@
 # Model Card — Plateforme d'estimation des prix des voitures d'occasion (V4.0)
 
 **Projet :** Plateforme d'estimation des prix des voitures d'occasion — Capstone EHTP/GIS, sujet n°1
-**Cible :** prix du véhicule en MAD (`prix_mad`) · **Méthodologie :** chapitres 5–6 du cours
+**Cible :** prix du véhicule en MAD (`prix_mad`)
 **Date :** 25/12/2026 · **Statut :** V4.0 — modèle ré-entraîné sur 36 258 lignes (train 28 998 / hold-out 7 260, split groupé anti quasi-doublons), cible `log1p` + perte L1, règle d'inférence partagée API/app
 
 ## 1. Version

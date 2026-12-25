@@ -35,13 +35,5 @@ Thumbs.db
 data/raw/lot_*.csv
 data/raw/all_annonces_brutes.csv
 
-# Sources de référence du cours (non redistribuées dans le dépôt)
-archive_sources/
-dsFadel_cours/
-
-# Audit, sauvegardes de travail et fichiers temporaires (audit I1/M1/L3)
-audit/
-_a_supprimer/
-prompt.txt
-.venv_install*.log
+# Fichiers temporaires
 *.out

@@ -1,7 +1,7 @@
 # Note de cadrage — Plateforme d'estimation des prix des voitures d'occasion
 
 ## 1. Contexte
-Projet réalisé dans le cadre du cours de Data Science / SIG 
+Projet réalisé dans le cadre du Capstone Data Science / SIG (EHTP).
 Sujet n°1 : estimation du prix des véhicules d'occasion à partir d'annonces publiques Avito, avec enrichissement géographique (régions du Maroc) et déploiement d'une application web interactive intégrant une carte choroplèthe régionale.
 
 ## 2. Problématique

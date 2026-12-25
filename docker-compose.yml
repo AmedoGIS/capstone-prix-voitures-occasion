@@ -1,0 +1,29 @@
+# Déploiement local complet (chapitre 6) : API FastAPI (:8000) + Streamlit (:8501)
+# Lancement : docker compose up --build   →  http://localhost:8501  (API : http://localhost:8000/docs)
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    image: prix-voitures-api:4.0
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile.app
+    image: prix-voitures-app:4.0
+    ports:
+      - "8501:8501"
+    environment:
+      # L'app appelle l'API par le nom de service Docker ; sans cette variable elle utilise le modèle local.
+      - API_URL=http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy

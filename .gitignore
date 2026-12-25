@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.dist-info/
+.eggs/
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+
+# pytest / notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs (runtime)
+*.log
+
+# Données brutes volumineuses : le jeu structuré (data/processed/) est le livrable versionné ;
+# les lots peuvent être re-collectés par scripts/scraping/scrape_avito.py
+data/raw/lot_*.csv
+data/raw/all_annonces_brutes.csv
+
+# Sources de référence du cours (non redistribuées dans le dépôt)
+archive_sources/
+dsFadel_cours/
+
+# Audit, sauvegardes de travail et fichiers temporaires (audit I1/M1/L3)
+audit/
+_a_supprimer/
+prompt.txt
+.venv_install*.log
+*.out

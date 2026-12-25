@@ -1,0 +1,165 @@
+{
+  "model_name": "HistGradientBoosting (L1, log1p)",
+  "target": "prix_mad",
+  "target_transform": "log1p",
+  "loss": "absolute_error",
+  "num_features": [
+    "annee",
+    "kilometrage",
+    "age_vehicule",
+    "km_par_an"
+  ],
+  "cat_features": [
+    "marque",
+    "modele_norm",
+    "energie",
+    "boite_vitesses",
+    "region"
+  ],
+  "features": [
+    "annee",
+    "kilometrage",
+    "age_vehicule",
+    "km_par_an",
+    "marque",
+    "modele_norm",
+    "energie",
+    "boite_vitesses",
+    "region"
+  ],
+  "reference_year": 2026,
+  "km_par_an_max": 100000.0,
+  "eur_rate": 10.7,
+  "n_train": 28998,
+  "n_test": 7260,
+  "n_total_modelisation": 36258,
+  "holdout": {
+    "modele": "HistGradientBoosting (L1, log1p)",
+    "MAE_holdout": 43308.439018719066,
+    "RMSE_holdout": 176512.5546651183,
+    "R2_holdout": 0.2856211755040814,
+    "R2_log_holdout": 0.6295645139198238,
+    "n_train": 28998.0,
+    "n_test": 7260.0,
+    "n_groupes_train": 28411.0,
+    "n_groupes_test": 7103.0,
+    "MAE_baseline_holdout": 97015.53374655648,
+    "R2_baseline_holdout": -0.042524458862474024
+  },
+  "cv_train": [
+    {
+      "modele": "Baseline (médiane)",
+      "MAE": 98707.5476384989,
+      "MAE_std": 1963.691268375397,
+      "RMSE": 219369.17921230692,
+      "RMSE_std": 7707.83058951469,
+      "R2": -0.04264655591420343,
+      "R2_std": 0.00266423580224592
+    },
+    {
+      "modele": "Ridge (linéaire)",
+      "MAE": 67751.8995971017,
+      "MAE_std": 1157.3879842064077,
+      "RMSE": 191087.1696018839,
+      "RMSE_std": 7651.309990938431,
+      "R2": 0.20903310313463316,
+      "R2_std": 0.014155264409628696
+    },
+    {
+      "modele": "RandomForest",
+      "MAE": 57481.2569696014,
+      "MAE_std": 1956.972427768461,
+      "RMSE": 184055.9791988224,
+      "RMSE_std": 8233.50016844265,
+      "R2": 0.2653243592144892,
+      "R2_std": 0.0417556524318001
+    },
+    {
+      "modele": "HistGradientBoosting (carré, brut)",
+      "MAE": 58798.25506430775,
+      "MAE_std": 2117.202367669773,
+      "RMSE": 184139.44782398158,
+      "RMSE_std": 7621.094806881152,
+      "R2": 0.2652521122783847,
+      "R2_std": 0.025373784700571996
+    },
+    {
+      "modele": "HistGradientBoosting (carré, log1p)",
+      "MAE": 48314.33063598401,
+      "MAE_std": 1354.2779798690567,
+      "RMSE": 185389.94121323404,
+      "RMSE_std": 7845.502082236552,
+      "R2": 0.2555566702334898,
+      "R2_std": 0.017346449856161433
+    },
+    {
+      "modele": "HistGradientBoosting (L1, brut)",
+      "MAE": 46042.20665477409,
+      "MAE_std": 1544.796663613388,
+      "RMSE": 186246.6188264664,
+      "RMSE_std": 8040.804471172809,
+      "R2": 0.24869536893378638,
+      "R2_std": 0.018496739481683885
+    },
+    {
+      "modele": "HistGradientBoosting (L1, log1p)",
+      "MAE": 45865.37513569773,
+      "MAE_std": 1304.6501786159386,
+      "RMSE": 186073.0512730809,
+      "RMSE_std": 7750.314419443797,
+      "R2": 0.25003132555351637,
+      "R2_std": 0.01688877566896044
+    }
+  ],
+  "search": {
+    "effectuee": true,
+    "famille": "HistGradientBoosting (L1, log1p)",
+    "n_iter": 8,
+    "cv": "GroupKFold(3) sur le train",
+    "meilleurs_parametres": {
+      "min_samples_leaf": 20,
+      "max_iter": 800,
+      "max_depth": null,
+      "learning_rate": 0.08,
+      "l2_regularization": 0.0
+    },
+    "mae_cv_tune": 46245.084793468726
+  },
+  "selection": {
+    "critere": "MAE minimale en CV groupée (train seul), départage par R2",
+    "meilleur_candidat": "HistGradientBoosting (L1, log1p)",
+    "mae_cv": 45865.37513569773,
+    "r2_cv": 0.25003132555351637
+  },
+  "split": {
+    "strategie": "group",
+    "colonnes_groupe": [
+      "sujet",
+      "prix_mad",
+      "annee",
+      "kilometrage",
+      "ville"
+    ],
+    "test_size": 0.2,
+    "random_state": 42,
+    "n_groupes_train": 28411,
+    "n_groupes_test": 7103,
+    "groupes_communs_train_test": 0
+  },
+  "quality_gate": {
+    "min_r2_cv": 0.2,
+    "min_r2_holdout": 0.15,
+    "mae_holdout_vs_baseline": "MAE_holdout < MAE_baseline_holdout"
+  },
+  "shap_status": "ok",
+  "shap_espace": "log1p",
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.7.2",
+    "pandas": "3.0.5",
+    "numpy": "2.5.1",
+    "scipy": "1.16.3",
+    "joblib": "1.5.2"
+  },
+  "protocol": "split groupé 80/20 d'abord (anti quasi-doublons) ; CV GroupKFold 5 plis + recherche aléatoire dans le train seul ; hold-out scoré une fois ; modèle livré = ajusté sur le train (80 %)."
+}

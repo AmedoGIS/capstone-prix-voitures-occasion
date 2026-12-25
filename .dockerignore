@@ -1,0 +1,19 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+*.log
+# Les lots bruts volumineux ne sont pas nécessaires aux images (données structurées + modèle suffisent)
+data/raw/
+notebooks/
+docs/
+archive_sources/
+dsFadel_cours/
+audit/
+_a_supprimer/
+tests/
+requirements-api.txt
+Dockerfile*
+docker-compose.yml
+.streamlit/

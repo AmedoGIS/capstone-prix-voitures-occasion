@@ -1,0 +1,94 @@
+# Configuration du projet — Plateforme d'estimation des prix des voitures d'occasion (Avito, Maroc)
+# Chapitre 6 du cours (Pr. Abdelhamid Fadel) : « config.yaml replaces constants in the code ».
+# Paths, seuils, hyperparamètres et quality gate vivent ici ; jamais de secrets (variables d'environnement).
+# Ce fichier est lu par scripts/preprocessing/prepare_data.py et scripts/modeling/train_models.py.
+
+data:
+  raw_dir: data/raw
+  processed_file: data/processed/voitures_propres.csv
+  checkpoint_file: data/raw/_checkpoint.json
+  scrape_log: data/raw/scrape.log
+  reference_year: 2026          # année de référence figée (reproductibilité : age_vehicule = reference_year - annee)
+
+model:
+  target: prix_mad
+  num_features:
+    - annee
+    - kilometrage
+    - age_vehicule
+    - km_par_an
+  cat_features:
+    - marque
+    - modele_norm
+    - energie
+    - boite_vitesses
+    - region
+  params:
+    random_forest:
+      n_estimators: 300
+      min_samples_leaf: 5
+      random_state: 42
+      n_jobs: -1
+    hist_gradient_boosting:
+      # Valeurs retenues par la recherche aléatoire V3 (CV groupée, MAE=47 577 sur le train ;
+      # détail dans models/model_metadata.json, champ "search"). Point de départ reproductible.
+      max_iter: 800
+      learning_rate: 0.08
+      max_depth: 6
+      min_samples_leaf: 20
+      l2_regularization: 0.0
+      random_state: 42
+    ridge_alpha: 10.0
+  # V3 (audit D2/D4) : architecture retenue par CV groupée sur le train seul
+  # (comparaison tracée dans audit/_exec/exp_model2.csv). Les hyperparamètres
+  # ci-dessus restent le point de départ ; la recherche aléatoire les ajuste
+  # et le résultat final est consigné dans models/model_metadata.json (champ "search").
+  target_transform: log1p          # cible modélisée en log1p(prix_mad), prédiction inversée par expm1
+  loss: absolute_error             # perte L1 (optimise directement la MAE, métrique métier)
+  rare_category_min_frequency: 50   # regroupement des modalités rares (one-hot)
+  unknown_category_label: "Inconnu"
+
+business_rules:
+  prix_mad_min: 5000
+  prix_mad_max: 5000000
+  annee_min: 1990
+  annee_max: 2027
+  kilometrage_max_plausible: 500000   # au-delà : valeur aberrante -> NaN (imputation pipeline), ligne conservée
+  km_par_an_max: 100000               # V3 (audit C4) : km/an au-delà -> NaN (âge <= 0 donne aussi NaN)
+
+evaluation:
+  test_size: 0.2
+  n_splits: 5
+  shuffle: true
+  random_state: 42
+  search_n_iter: 8
+  search_cv_splits: 3
+  # V3 (audit C3) : split groupé — une annonce et ses quasi-doublons (même sujet,
+  # même prix, même année, même kilométrage, même ville) restent dans le même pli.
+  group_split_strategy: group
+  group_columns: [sujet, prix_mad, annee, kilometrage, ville]
+
+quality_gate:
+  min_r2_holdout: 0.15          # le modèle livré doit battre nettement le baseline (R2 <= 0)
+  min_r2_cv: 0.20
+
+scraping:
+  base_url: "https://www.avito.ma/fr/maroc/voitures_d_occasion"
+  lot_size: 200
+  max_pages: 5000
+  sleep_between_pages: 1.0
+  request_timeout: 30
+  max_retries: 3                     # V3 (audit B3) : tentatives par page avant échec tracé
+  backoff_base_seconds: 5.0          # attente = base * 2^(tentative-1)
+  user_agent: "AutoValueMA-Capstone/3.0 (projet academique EHTP; scraping a but pedagogique)"
+
+app:
+  host: localhost
+  port: 8501
+  geojson_file: app/maroc_regions.geojson
+  cities_file: app/data/villes_maroc.csv
+  eur_rate: 10.7                # 1 EUR ≈ 10,7 MAD (affichage approximatif uniquement)
+  map_min_effectif: 10          # V3 : en dessous, une région n'est pas colorée (données insuffisantes)
+  map_faible_effectif: 30       # V3 : seuil d'alerte « effectif faible » dans les infobulles des cartes
+  default_year: 2020            # V3 : valeurs initiales du formulaire d'estimation
+  default_km: 60000

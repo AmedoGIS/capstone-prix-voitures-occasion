@@ -1,0 +1,23 @@
+# requirements.txt — versions épinglées alignées sur l'environnement d'entraînement V4 (Python 3.13)
+# Chapitre 6 du cours : « Pinned versions make the training run reproducible a year later ».
+# Vérifié dans le venv V3 le 17/12/2026 (streamlit 1.61.0, plotly 7.2.0, python-pptx 1.0.2, websockets 16.1.1).
+# Nettoyage audit 17/12/2026 : dépendances inutilisées retirées (seaborn, beautifulsoup4, lxml, geopandas, shapely).
+numpy==2.5.1
+pandas==3.0.5
+scikit-learn==1.7.2
+scipy==1.16.3
+matplotlib==3.11.1
+joblib==1.5.2
+requests==2.32.5
+streamlit==1.61.0
+plotly==7.2.0
+python-pptx==1.0.2
+shap==0.54.1
+pyyaml==6.0.3
+# API + tests (chapitre 6 : data product testé)
+fastapi==0.168.0
+uvicorn==0.52.1
+httpx==0.28.1            # requis par fastapi.testclient (tests d'API)
+pytest==8.4.2
+# Tests visuels/flux Chromium via CDP (scripts/testing/cdp_visual_test.py)
+websockets==16.1.1

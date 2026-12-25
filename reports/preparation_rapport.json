@@ -1,0 +1,90 @@
+{
+  "lignes_brutes_lots": 50023,
+  "etapes": [
+    {
+      "etape": "masquage_telephones",
+      "avant": 50023,
+      "apres": 50023,
+      "exclues": 0,
+      "lignes_modifiees": 151
+    },
+    {
+      "etape": "dedup_id_annonce",
+      "avant": 50023,
+      "apres": 48416,
+      "exclues": 1607
+    },
+    {
+      "etape": "prix_requis",
+      "avant": 48416,
+      "apres": 37202,
+      "exclues": 11214,
+      "motif": "cible manquante (non imputable)"
+    },
+    {
+      "etape": "plage_prix",
+      "avant": 37202,
+      "apres": 36693,
+      "exclues": 509,
+      "detail": {
+        "prix_inferieur_min": 389,
+        "prix_superieur_max": 120
+      },
+      "bornes": [
+        5000,
+        5000000
+      ]
+    },
+    {
+      "etape": "plage_annee",
+      "avant": 36693,
+      "apres": 36258,
+      "exclues": 435,
+      "detail": {
+        "annee_hors_plage": 435,
+        "annee_manquante_conservee": 107
+      },
+      "bornes": [
+        1990,
+        2027
+      ]
+    },
+    {
+      "etape": "km_negatif",
+      "avant": 36258,
+      "apres": 36258,
+      "exclues": 0
+    },
+    {
+      "etape": "km_aberrant_mis_a_nan",
+      "avant": 36258,
+      "apres": 36258,
+      "exclues": 0,
+      "lignes_modifiees": 239,
+      "seuil": 500000
+    },
+    {
+      "etape": "km_par_an_invalide_mis_a_nan",
+      "avant": 36258,
+      "apres": 36258,
+      "exclues": 0,
+      "lignes_modifiees": 536,
+      "detail": {
+        "age_non_positif": 507,
+        "km_par_an_superieur_seuil": 29
+      },
+      "seuil": 100000
+    }
+  ],
+  "lignes_finales": 36258,
+  "colonnes_finales": 18,
+  "qualite_finale": {
+    "marque_manquante": 6003,
+    "region_manquante": 191,
+    "modele_norm_manquant": 6496,
+    "modele_norm_modalites": 1336,
+    "telephones_restants": 0
+  },
+  "fichier_sortie": "data/processed/voitures_propres.csv",
+  "reference_year": 2026
+}

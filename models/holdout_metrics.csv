@@ -1,0 +1,2 @@
+modele,MAE_holdout,RMSE_holdout,R2_holdout,R2_log_holdout,n_train,n_test,n_groupes_train,n_groupes_test,MAE_baseline_holdout,R2_baseline_holdout
+"HistGradientBoosting (L1, log1p)",43308.439018719066,176512.5546651183,0.2856211755040814,0.6295645139198238,28998,7260,28411,7103,97015.53374655648,-0.042524458862474024

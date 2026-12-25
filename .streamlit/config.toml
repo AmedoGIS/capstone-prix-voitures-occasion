@@ -1,0 +1,15 @@
+# Configuration Streamlit du projet (audit K4) : barre d'outils réduite (bouton Deploy masqué).
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+# Thème aligné sur le design system app.css (accent ambre pour radios, curseurs, focus).
+[theme]
+base = "dark"
+primaryColor = "#f59e0b"
+backgroundColor = "#0b0e14"
+secondaryBackgroundColor = "#121722"
+textColor = "#f1f5f9"
+font = "sans serif"

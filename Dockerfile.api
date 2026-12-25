@@ -1,0 +1,17 @@
+# API FastAPI (chapitre 6 du cours) — build : docker build -f Dockerfile.api -t prix-voitures-api:4.0 .
+# V4 : dépendances minimales (requirements-api.txt) ; seul le module pur app/core/domain.py
+# est copié depuis app/ (aucune dépendance Streamlit) pour partager les règles d'inférence.
+# Fichiers requis par api/main.py : api/, app/core/domain.py, models/best_model.joblib,
+# model_metadata.json, residual_quantiles.json (intervalle 80 % conditionnel)
+# et api_regions_stats.json (/regions).
+FROM python:3.13-slim
+WORKDIR /app
+COPY requirements-api.txt .
+RUN pip install --no-cache-dir -r requirements-api.txt
+COPY api/ ./api/
+COPY app/core/__init__.py app/core/domain.py ./app/core/
+COPY models/best_model.joblib models/model_metadata.json models/residual_quantiles.json models/api_regions_stats.json ./models/
+EXPOSE 8000
+HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
+  CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]

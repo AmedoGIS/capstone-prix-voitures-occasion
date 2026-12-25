@@ -1,8 +1,6 @@
 # Checklist de dépôt GitHub — Projet Data Science / SIG (EHTP) — V4.0
 
-**Destinataire :** Pr. Abdelhamid Fadil (`fadil@ehtp.ac.ma`) via Teams
-**Échéance : 12/12/2026**
-**Version vérifiée :** V4.0 (25/12/2026)
+
 
 ---
 
@@ -45,17 +43,11 @@
 - [ ] `docker compose config` valide ; **build/up non exécuté** (démon Docker arrêté sur cette machine).
 
 ## Livrables communiqués
+  Lien URL du dépôt GitHub transmis (après push).
+  URL de l'application déployée (Streamlit Cloud) reportée dans le README.
+  Rapport Markdown (`docs/rapport.md`, chiffres V3.1 alignés sur les artefacts).
+  Trame de soutenance 15 min (`docs/soutenance.md`, 8 questions pièges) + présentation V3.1 (`Presentation_Estimation_Prix_V3.pptx`).
+  Noms de l'équipe complétés (README, soutenance, diapositive 1).
+  Envoi Teams.
 
-- [ ] Lien URL du dépôt GitHub transmis (après push).
-- [ ] URL de l'application déployée (Streamlit Cloud) reportée dans le README.
-- [x] Rapport Markdown (`docs/rapport.md`, chiffres V3.1 alignés sur les artefacts).
-- [x] Trame de soutenance 15 min (`docs/soutenance.md`, 8 questions pièges) + présentation V3.1 (`Presentation_Estimation_Prix_V3.pptx`).
-- [ ] Noms de l'équipe complétés (README, soutenance, diapositive 1).
-- [ ] Envoi Teams à `fadil@ehtp.ac.ma` avant le **12/12/2026** (action équipe — échéance du capstone).
 
-## Après le dépôt
-
-- [ ] Vérifier que le lien GitHub est accessible (après push).
-- [ ] Confirmer la réception par l'encadrant (après envoi).
-- [x] `state.json` à jour avec l'état final V4.0.
-- [x] CI GitHub Actions (`.github/workflows/ci.yml`) et `.env.example` / `.editorconfig` fournis.

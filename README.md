@@ -84,7 +84,6 @@ python scripts/sync_app_copies.py                              # → synchronise
 pytest -q                                                      # 115 tests
 streamlit run app/app.py --server.port 8501 &                  # puis :
 python scripts/testing/cdp_visual_test.py --base-url http://127.0.0.1:8501   # tests visuels/flux Chromium/CDP
-python scripts/reporting/build_presentation_v3.py              # régénère Presentation_Estimation_Prix_V3.pptx
 ```
 
 Toute la configuration (chemins, seuils, hyperparamètres, quality gate, réglages d'affichage) est dans **`config.yaml`** ; les chiffres affichés dans l'app viennent des JSON (`app/data/dataset_summary.json`, `app/models/*.json`) via `app/core/figures.py` ; aucun secret dans le dépôt. Les variables optionnelles sont documentées dans `.env.example`.
@@ -113,7 +112,7 @@ models/         best_model.joblib + metrics/holdout/feature_importance + v3_eval
                 + residual_quantiles.json + holdout_predictions.csv + model_metadata.json + api_regions_stats.json
 reports/        figures (permutation, SHAP, prédiction vs réel, résidus) · preparation_rapport.json · analyse_prix_manquants.json · geocodage_villes.json
 tests/          pytest : données, préparation, scraper, modèle, domaine partagé, carte, géo, estimation, graphiques, API, sync, app
-docs/           rapport complet, cadrage, rapports de phase, model card, soutenance, checklist
+docs/           rapport complet, cadrage, rapports de phase, model card, checklist
 config.yaml · requirements.txt · requirements-api.txt · Dockerfile.api/.app · docker-compose.yml · .github/workflows/ci.yml
 ```
 
@@ -122,7 +121,7 @@ config.yaml · requirements.txt · requirements-api.txt · Dockerfile.api/.app �
 - Rapport complet : [`docs/rapport.md`](docs/rapport.md)
 - Note de cadrage : [`docs/note_cadrage.md`](docs/note_cadrage.md)
 - Model card : [`docs/modele_carte.md`](docs/modele_carte.md)
-- Soutenance 15 min : [`docs/soutenance.md`](docs/soutenance.md) · Checklist dépôt : [`docs/checklist_github.md`](docs/checklist_github.md)
+- Checklist dépôt : [`docs/checklist_github.md`](docs/checklist_github.md)
 - Tutoriel express : [`TUTORIAL.md`](TUTORIAL.md)
 - Rapports de phase (collecte, description, exploration, qualité, nettoyage, variables, features) : `docs/rapport_*.md`.
 

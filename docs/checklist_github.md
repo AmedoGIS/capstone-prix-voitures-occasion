@@ -17,14 +17,13 @@
 
 | Catégorie | Fichiers / dossiers |
 |---|---|
-| Documentation | `README.md`, `TUTORIAL.md`, `docs/note_cadrage.md`, `docs/rapport.md`, `docs/soutenance.md`, `docs/checklist_github.md`, `docs/modele_carte.md`, `docs/rapport_*.md` (V3) |
+| Documentation | `README.md`, `TUTORIAL.md`, `docs/note_cadrage.md`, `docs/rapport.md`, `docs/checklist_github.md`, `docs/modele_carte.md`, `docs/rapport_*.md` (V3) |
 | Données structurées | `data/processed/voitures_propres.csv`, `data/reference/villes_maroc.csv` (lots bruts `data/raw/` non versionnés, re-collectables) |
-| Scripts | `scripts/run_all.py`, `scripts/sync_app_copies.py`, `scripts/common.py`, `scripts/scraping/scrape_avito.py`, `scripts/preprocessing/{prepare_data,analyse_prix_manquants,build_dataset_summary,build_api_aggregates}.py`, `scripts/geospatial/{build_city_reference,simplify_geojson}.py`, `scripts/modeling/{train_models,evaluate_v3}.py`, `scripts/testing/cdp_visual_test.py`, `scripts/reporting/build_presentation_v3.py` |
+| Scripts | `scripts/run_all.py`, `scripts/sync_app_copies.py`, `scripts/common.py`, `scripts/scraping/scrape_avito.py`, `scripts/preprocessing/{prepare_data,analyse_prix_manquants,build_dataset_summary,build_api_aggregates}.py`, `scripts/geospatial/{build_city_reference,simplify_geojson}.py`, `scripts/modeling/{train_models,evaluate_v3}.py`, `scripts/testing/cdp_visual_test.py` |
 | Modèle | `models/best_model.joblib`, `model_metadata.json`, `metrics.csv`, `holdout_metrics.csv`, `feature_importance.csv`, `shap_importance.csv`, `v3_evaluation.json`, `segment_metrics.csv`, `residual_quantiles.json`, `holdout_predictions.csv`, `api_regions_stats.json` |
 | Application | `app/app.py`, `app/app.css`, `app/core/`, `app/views/`, `app/vendor/leaflet/`, `app/maroc_regions.geojson` (0,14 Mo), `app/data/`, `app/models/`, `app/reports/` |
 | API | `api/main.py` (4.0.0 : `/health`, `/predict`, `/regions`) |
 | Figures / évaluation | `reports/*.png`, `reports/preparation_rapport.json`, `reports/analyse_prix_manquants.json`, `reports/geocodage_villes.json` |
-| Présentation | `Presentation_Estimation_Prix_V3.pptx` (à régénérer avec les chiffres V4 avant soutenance) |
 | Config / Docker | `config.yaml`, `.streamlit/config.toml`, `Dockerfile.api`, `Dockerfile.app`, `docker-compose.yml` |
 
 ## Vérifications techniques (passe du 25/12/2026)
@@ -44,8 +43,7 @@
   Lien URL du dépôt GitHub transmis (après push).
   URL de l'application déployée (Streamlit Cloud) reportée dans le README.
   Rapport Markdown (`docs/rapport.md`, chiffres V3.1 alignés sur les artefacts).
-  Trame de soutenance 15 min (`docs/soutenance.md`, 8 questions pièges) + présentation V3.1 (`Presentation_Estimation_Prix_V3.pptx`).
-  Noms de l'équipe complétés (README, soutenance, diapositive 1).
+  Noms de l'équipe complétés (README).
   Envoi Teams.
 
 

@@ -41,7 +41,7 @@ Le capstone précise que les variables listées sont « à titre indicatif ». P
 - Prix affiché ≠ prix de transaction réel (biais d'annonce).
 - Couverture géographique dépendante des villes renseignées dans les annonces.
 - Anti-bot Avito possible : collecte au maximum réel possible, journalisation de l'écart et des causes.
-- Livrables : rapport, datasets structurés, scripts reproductibles, application web, trame de soutenance, checklist GitHub.
+- Livrables : rapport, datasets structurés, scripts reproductibles, application web, checklist GitHub.
 - Dépôt : Teams avant le 12/12/2026.
 
 ## 7. Démarche
@@ -51,4 +51,4 @@ Cycle CRISP-DM en 6 phases (compréhension métier, compréhension données, pr�
 1. Rapport complet (cadrage + phases CRISP-DM jusqu'au déploiement).
 2. Datasets structurés et scripts reproductibles.
 3. Application web interactive (estimation + carte choroplèthe régionale).
-4. Guide/trame de soutenance 15 min + checklist dépôt GitHub.
+4. Checklist dépôt GitHub.

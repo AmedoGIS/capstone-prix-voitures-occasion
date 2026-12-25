@@ -72,9 +72,3 @@ Hold-out scellé (7 260 annonces, split groupé) : **MAE 43 308 MAD, RMSE 176 51
 CV GroupKFold 5 plis (train) : HistGradientBoosting (L1, log1p) MAE 45 865 MAD / R² 0,250.
 Intervalle 80 % conditionnel par bande de prix prédite : couverture hold-out **81,1 %** (80,0 / 80,8 / 82,5 / 81,6 / 93,0 % par bande) · 72 segments évalués.
 Géocodage : 140 villes, **99,4 %** des annonces localisées. Marque inconnue : **16,6 %** (contre 22,3 % en V3.1).
-
-## Présentation
-
-```bash
-python scripts/reporting/build_presentation_v3.py   # régénère Presentation_Estimation_Prix_V3.pptx (8 diapositives)
-```

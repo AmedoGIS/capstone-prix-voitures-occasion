@@ -42,7 +42,7 @@ Le capstone précise que les variables listées sont « à titre indicatif ». P
 - Couverture géographique dépendante des villes renseignées dans les annonces.
 - Anti-bot Avito possible : collecte au maximum réel possible, journalisation de l'écart et des causes.
 - Livrables : rapport, datasets structurés, scripts reproductibles, application web, trame de soutenance, checklist GitHub.
-- Dépôt : Teams à `fadil@ehtp.ac.ma` avant le 12/12/2026.
+- Dépôt : Teams avant le 12/12/2026.
 
 ## 7. Démarche
 Cycle CRISP-DM en 6 phases (compréhension métier, compréhension données, préparation, modélisation, évaluation, déploiement).

@@ -161,7 +161,7 @@ def footer() -> None:
         '<footer class="fg-footer">'
         f'{img("logo", "", "fg-icon-sm")}'
         '<div><strong>Plateforme d\'estimation des prix des voitures d\'occasion — Maroc</strong>'
-        f'<span>Capstone Data Science / SIG · EHTP · Pr. Abdelhamid Fadil · Données Avito réelles '
+        f'<span>Capstone Data Science / SIG · EHTP · Données Avito réelles '
         f'({nb} lignes collectées, {na} annonces structurées) · '
         'Prix affiché ≠ prix de transaction.</span></div>'
         '</footer>',

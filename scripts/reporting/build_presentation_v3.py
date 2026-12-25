@@ -20,11 +20,11 @@ DST = ROOT / "Presentation_Estimation_Prix_V3.pptx"
 
 SLIDES: list[tuple[str, list[str]]] = [
     ("Plateforme d'estimation des prix des voitures d'occasion — V3.1", [
-        "Capstone Project Data Science / SIG — EHTP, 2ᵉ année GIS (Pr. Abdelhamid Fadil) — Sujet n°1",
+        "Capstone Project Data Science / SIG — EHTP, 2ᵉ année GIS — Sujet n°1",
         "Prédiction du prix (MAD) par scraping des annonces Avito + carte régionale",
         "Démarche CRISP-DM, chapitres 1 à 6 du cours",
         "V3.1 : modèle log1p + L1, split groupé, intervalle 80 % par bande de prix, 140 villes géocodées",
-        "[Noms de l'équipe à compléter] — Dépôt Teams : fadil@ehtp.ac.ma avant le 12/12/2026",
+        "[Noms de l'équipe à compléter] — Dépôt Teams avant le 12/12/2026",
     ]),
     ("1. Problème métier", [
         "Marché de l'occasion opaque : aucune cotation publique fiable",

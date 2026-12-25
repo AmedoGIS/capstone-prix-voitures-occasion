@@ -2,7 +2,7 @@
 
 **Projet :** Plateforme d'estimation des prix des voitures d'occasion au Maroc (scraping Avito)
 **Cible :** Prix en MAD · **Démarche :** CRISP-DM (6 phases)
-**Présentants :** Ahmed Riyad Salghi, Elardi Hind, El Ghabri Hassnae · **Destinataire :** Pr. Abdelhamid Fadil (fadil@ehtp.ac.ma)
+**Présentants :** Ahmed Riyad Salghi, Elardi Hind, El Ghabri Hassnae
 **Support :** `Presentation_Estimation_Prix_V3.pptx` (8 diapositives) + démo live de l'application
 
 ---
@@ -26,7 +26,7 @@
 ## Détail par diapositive
 
 ### Diapo 1 — Titre
-- Titre du projet (V4.0), nom, filière, encadrant (Pr. Abdelhamid Fadil), date.
+- Titre du projet (V4.0), nom, filière, encadrant, date.
 
 ### Diapo 2 — Problématique
 - « Combien vaut une voiture d'occasion au Maroc ? » : pas de cotation publique fiable, les annonces Avito sont la seule source granulaire.
@@ -64,7 +64,7 @@
 
 ### Diapo 8 — Conclusion & livrables
 - Rapport, dataset structuré, scripts reproductibles, modèle, application web, présentation.
-- Restant à faire (action équipe) : dépôt GitHub, déploiement Streamlit Cloud + URL dans le README, noms d'équipe, envoi Teams `fadil@ehtp.ac.ma`.
+- Restant à faire (action équipe) : dépôt GitHub, déploiement Streamlit Cloud + URL dans le README, noms d'équipe, envoi Teams.
 
 ---
 

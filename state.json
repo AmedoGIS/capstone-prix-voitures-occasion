@@ -1,5 +1,5 @@
 {
-  "project": "Plateforme d'estimation des prix des voitures d'occasion — Capstone Data Science / SIG, EHTP (Pr. Abdelhamid Fadil), sujet n°1",
+  "project": "Plateforme d'estimation des prix des voitures d'occasion — Capstone Data Science / SIG, EHTP, sujet n°1",
   "team": ["Ahmed Riyad Salghi", "Elardi Hind", "El Ghabri Hassnae"],
   "repository": "https://github.com/AmedoGIS/capstone-prix-voitures-occasion",
   "version": "V4.0",
@@ -10,7 +10,7 @@
   "todo": [
     "Dépôt GitHub capstone-prix-voitures-occasion créé et poussé (25/12/2026) ; à rendre accessible à l'encadrant (public ou collaborateur)",
     "Déployer l'application sur Streamlit Community Cloud et reporter l'URL dans le README (consigne capstone)",
-    "Envoyer le lien GitHub via Teams à fadil@ehtp.ac.ma (action équipe)"
+    "Envoyer le lien GitHub via Teams (action équipe)"
   ],
   "in_progress": [],
   "done": [
@@ -81,5 +81,5 @@
     "pipeline": "scripts/run_all.py",
     "sync_app": "scripts/sync_app_copies.py"
   },
-  "next_action": "Actions equipe uniquement : git init/commit/push vers GitHub, build Docker (docker compose up --build), deploiement Streamlit Cloud (main file app/app.py), recharger les noms d'equipe, reporter les URL dans le README, puis envoi Teams a fadil@ehtp.ac.ma. Code, donnees, modele, API, tests (115 pytest) et documentation V4.0 sont a jour localement."
+  "next_action": "Actions equipe uniquement : git init/commit/push vers GitHub, build Docker (docker compose up --build), deploiement Streamlit Cloud (main file app/app.py), recharger les noms d'equipe, reporter les URL dans le README, puis envoi Teams. Code, donnees, modele, API, tests (115 pytest) et documentation V4.0 sont a jour localement."
 }

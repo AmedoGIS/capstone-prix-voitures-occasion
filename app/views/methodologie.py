@@ -23,7 +23,7 @@ def _esp(v):
 page_header(
     "Documentation du projet",
     "Méthodologie CRISP-DM et architecture technique",
-    "Capstone Project Data Science / SIG — EHTP, 2ᵉ année GIS, Pr. Abdelhamid Fadil — "
+    "Capstone Project Data Science / SIG — EHTP, 2ᵉ année GIS — "
     "Sujet n°1 : Plateforme d'estimation des prix des voitures d'occasion (Avito, Maroc).",
     icon="school",
 )

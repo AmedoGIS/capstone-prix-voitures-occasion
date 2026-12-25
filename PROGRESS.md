@@ -134,7 +134,7 @@ Le projet suit désormais la méthodologie du cours dsFadel_cours (6 chapitres, 
 1. **Surveillance automatique active** : le watcher (PID 1896) vérifie toutes les 5 min jusqu'à 50 000 annonces ou arrêt du scraper.
 2. À la fin de la collecte (50k-100k) : relancer `prepare_data.py` puis `train_models.py` sur le jeu complet.
 3. Recopier modèle + données dans `app/`, re-vérifier l'app (HTTP 200).
-4. **Dépôt Teams `fadil@ehtp.ac.ma` avant le 12/12/2026** (étape à votre charge, laissée de côté comme demandé).
+4. **Dépôt Teams avant le 12/12/2026** (étape à votre charge, laissée de côté comme demandé).
 ### 2026-12-10 — Validation et corrections de fin de session
 ### 2026-12-10 — Validation complète de la chaîne (fin de session)
 
@@ -169,7 +169,7 @@ Le projet suit désormais la méthodologie du cours dsFadel_cours (6 chapitres, 
 
 **Condition volumétrique 50 003 / 50 000 : 100,01 % — ATTEINTE.**
 
-**Reste a faire : Depot Teams `fadil@ehtp.ac.ma` avant le 12/12/2026 (echeance ce jour).**
+**Reste a faire : Depot Teams avant le 12/12/2026 (echeance ce jour).**
 
 ---
 ### 2026-12-11 — Re-collecte + Re-entraînement complet (objectif ≥ 50 005)

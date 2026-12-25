@@ -3,7 +3,7 @@
 **Cadre :** Capstone Project Data Science / SIG — EHTP, 2ᵉ année GIS, Sujet n°1
 **Cible :** prix du véhicule en MAD (`prix_mad`) · **Démarche :** CRISP-DM (6 phases), chapitres 1–6 du cours
 **Version :** V4.0 (25/12/2026) — hérite des correctifs V3.1 et ajoute : règle d'inférence unique API/app (`app/core/domain.py`), correctif `km_par_an` (âge ≤ 0 / seuil), extraction marque/modèle renforcée, API 4.0.0 durcie, export JSON, CI GitHub Actions, 115 tests
-**Dépôt :** GitHub + lien application dans le README ; envoi Teams `fadil@ehtp.ac.ma` avant le 12/12/2026 (hors périmètre de cette passe locale)
+**Dépôt :** GitHub + lien application dans le README ; envoi Teams avant le 12/12/2026 (hors périmètre de cette passe locale)
 
 ---
 
@@ -112,6 +112,6 @@ Layout conforme au ch. 6 : `config.yaml` lu par les scripts et l'app (seuils, hy
 | Jeu de données structuré | `data/processed/voitures_propres.csv` (36 258 × 18) |
 | Application déployée/documentée | `app/app.py` (V4, 7 pages) + API `api/main.py` (4.0.0) + Docker ; URL à reporter dans `README.md` après déploiement Cloud |
 | Soutenance 15 min | `docs/soutenance.md` + `Presentation_Estimation_Prix_V3.pptx` (8 diapositives) |
-| Dépôt GitHub | checklist `docs/checklist_github.md` ; envoi Teams `fadil@ehtp.ac.ma` avant le 12/12/2026 |
+| Dépôt GitHub | checklist `docs/checklist_github.md` ; envoi Teams avant le 12/12/2026 |
 
 **Limites générales.** Échantillon Avito (offres, pas transactions) ; Casablanca surreprésentée (36,2 %) ; Sud sous-couvert ; 16,6 % de marques inconnues ; modèle valable pour le millésime de collecte (référence 2026) ; bande > 600 k MAD peu peuplée en hold-out (43 prédictions, intervalle conservateur) ; tests visuels/CDP et build Docker non rejoués dans cette passe (démon Docker arrêté, Chromium non relancé) ; actions externes (GitHub, Streamlit Cloud, noms d'équipe, Teams) restant à faire par l'équipe. Améliorations possibles : extraction fiabilisée des équipements/puissance, `modele` normalisé complet, réentraînement final sur 100 % après scoring (actuellement : train seul, par intégrité du protocole).

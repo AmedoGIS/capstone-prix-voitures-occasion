@@ -64,7 +64,7 @@
 
 ### Diapo 8 — Conclusion & livrables
 - Rapport, dataset structuré, scripts reproductibles, modèle, application web, présentation.
-- Restant à faire (action équipe) : dépôt GitHub, déploiement Streamlit Cloud + URL dans le README, noms d'équipe, envoi Teams.
+- Restant à faire (action équipe) : dépôt GitHub, noms d'équipe, envoi Teams.
 
 ---
 

@@ -110,7 +110,7 @@ Layout conforme au ch. 6 : `config.yaml` lu par les scripts et l'app (seuils, hy
 |---|---|
 | Rapport (cadrage + 6 phases) | `docs/rapport.md` (ce document), `docs/note_cadrage.md` |
 | Jeu de données structuré | `data/processed/voitures_propres.csv` (36 258 × 18) |
-| Application déployée/documentée | `app/app.py` (V4, 7 pages) + API `api/main.py` (4.0.0) + Docker ; URL à reporter dans `README.md` après déploiement Cloud |
+| Application déployée | `app/app.py` (V4, 7 pages) sur Streamlit Community Cloud : https://capstone-prix-voitures-occasion-bkfbxyocqqmhsurb6dc7mz.streamlit.app/ ; API `api/main.py` (4.0.0) + Docker |
 | Soutenance 15 min | `docs/soutenance.md` + `Presentation_Estimation_Prix_V3.pptx` (8 diapositives) |
 | Dépôt GitHub | checklist `docs/checklist_github.md` ; envoi Teams avant le 12/12/2026 |
 

@@ -1,6 +1,8 @@
 # Plateforme d'estimation des prix des voitures d'occasion — V4.0
 
-Projet Data Science / SIG — EHTP, 2ᵉ année GIS (Pr. Abdelhamid Fadil) — Sujet n°1 du Capstone Project Data-Science GIS v2026.
+Projet Data Science / SIG — EHTP, 2ᵉ année GIS Sujet n°1 du Capstone Project Data-Science GIS v2026.
+Réalisé par : 
+  **Équipe :** Ahmed Riyad Salghi, Elardi Hind, El ghabri Hassnae
 
 Prédiction du prix des voitures d'occasion au Maroc (MAD) à partir des annonces Avito scrapées, avec carte choroplèthe régionale et carte des points de vente. Démarche CRISP-DM en 6 phases, méthodologie des chapitres 1 à 6 du cours `dsFadel_cours`.
 

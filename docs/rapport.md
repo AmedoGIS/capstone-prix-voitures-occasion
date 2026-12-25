@@ -1,10 +1,5 @@
 # Rapport — Plateforme d'estimation des prix des voitures d'occasion (Maroc)
 
-**Cadre :** Capstone Project Data Science / SIG — EHTP, 2ᵉ année GIS, Sujet n°1
-**Cible :** prix du véhicule en MAD (`prix_mad`) · **Démarche :** CRISP-DM (6 phases), chapitres 1–6 du cours
-**Version :** V4.0 (25/12/2026) — hérite des correctifs V3.1 et ajoute : règle d'inférence unique API/app (`app/core/domain.py`), correctif `km_par_an` (âge ≤ 0 / seuil), extraction marque/modèle renforcée, API 4.0.0 durcie, export JSON, CI GitHub Actions, 115 tests
-**Dépôt :** GitHub + lien application dans le README ; envoi Teams avant le 12/12/2026 (hors périmètre de cette passe locale)
-
 ---
 
 ## 1. Compréhension du métier (Phase 1)

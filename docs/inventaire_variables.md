@@ -26,4 +26,4 @@ Jeu : `data/processed/voitures_propres.csv` — 36 258 lignes × 18 colonnes.
 
 **Variables du sujet capstone non retenues** : puissance fiscale et état — absentes des champs structurés Avito, non fiabilisées dans le texte libre (voir `docs/note_cadrage.md` §4).
 
-**Colonnes retirées depuis la V1 :** `prix_10k`, `*_code`, `date_annonce` (relatif, inexploitable). Voir `docs/archive/inventaire_variables.md` pour l'historique.
+**Colonnes retirées depuis la V1 :** `prix_10k`, `*_code`, `date_annonce` (relatif, inexploitable).

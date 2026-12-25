@@ -11,23 +11,21 @@
 - [x] README.md à la racine : présentation, nouveautés V3.1, installation, lancement, structure.
 - [x] `.gitignore` configuré (Python, `__pycache__`, `.venv`, logs, lots bruts volumineux ; `audit/` à exclure du premier commit).
 - [x] `requirements.txt` épinglé + `requirements-api.txt` minimal (API).
-- [x] `state.json` et `PROGRESS.md` à jour (V3.1, phase 6, compteurs vérifiés).
 - [x] Aucune donnée sensible / clé API / token ; `prompt.txt` et `.venv_install_v3.log` déplacés dans `_a_supprimer/` (exclus du dépôt).
 
 ## Fichiers à inclure dans le dépôt
 
 | Catégorie | Fichiers / dossiers |
 |---|---|
-| Documentation | `README.md`, `TUTORIAL.md`, `docs/note_cadrage.md`, `docs/rapport.md`, `docs/soutenance.md`, `docs/checklist_github.md`, `docs/modele_carte.md`, `docs/rapport_*.md` (V3) ; `docs/archive/` (V1/V2 obsolètes, bannière) |
+| Documentation | `README.md`, `TUTORIAL.md`, `docs/note_cadrage.md`, `docs/rapport.md`, `docs/soutenance.md`, `docs/checklist_github.md`, `docs/modele_carte.md`, `docs/rapport_*.md` (V3) |
 | Données structurées | `data/processed/voitures_propres.csv`, `data/reference/villes_maroc.csv` (lots bruts `data/raw/` non versionnés, re-collectables) |
 | Scripts | `scripts/run_all.py`, `scripts/sync_app_copies.py`, `scripts/common.py`, `scripts/scraping/scrape_avito.py`, `scripts/preprocessing/{prepare_data,analyse_prix_manquants,build_dataset_summary,build_api_aggregates}.py`, `scripts/geospatial/{build_city_reference,simplify_geojson}.py`, `scripts/modeling/{train_models,evaluate_v3}.py`, `scripts/testing/cdp_visual_test.py`, `scripts/reporting/build_presentation_v3.py` |
 | Modèle | `models/best_model.joblib`, `model_metadata.json`, `metrics.csv`, `holdout_metrics.csv`, `feature_importance.csv`, `shap_importance.csv`, `v3_evaluation.json`, `segment_metrics.csv`, `residual_quantiles.json`, `holdout_predictions.csv`, `api_regions_stats.json` |
 | Application | `app/app.py`, `app/app.css`, `app/core/`, `app/views/`, `app/vendor/leaflet/`, `app/maroc_regions.geojson` (0,14 Mo), `app/data/`, `app/models/`, `app/reports/` |
 | API | `api/main.py` (4.0.0 : `/health`, `/predict`, `/regions`) |
-| Figures / évaluation | `reports/*.png`, `reports/preparation_rapport.json`, `reports/analyse_prix_manquants.json`, `reports/geocodage_villes.json`, `reports/visual/` |
+| Figures / évaluation | `reports/*.png`, `reports/preparation_rapport.json`, `reports/analyse_prix_manquants.json`, `reports/geocodage_villes.json` |
 | Présentation | `Presentation_Estimation_Prix_V3.pptx` (à régénérer avec les chiffres V4 avant soutenance) |
 | Config / Docker | `config.yaml`, `.streamlit/config.toml`, `Dockerfile.api`, `Dockerfile.app`, `docker-compose.yml` |
-| Suivi | `state.json`, `PROGRESS.md` |
 
 ## Vérifications techniques (passe du 25/12/2026)
 

@@ -19,7 +19,7 @@ Prédiction du prix des voitures d'occasion au Maroc (MAD) à partir des annonce
 - **Données** : extraction marque/modèle renforcée (identifiants de listing « 1821 - … », « Stellantis - … », « 1ère main … », emoji, tournures) → marque inconnue **16,6 %** contre 22,3 % en V3.1, `modele_norm` 1 336 modalités (6 496 manquants contre 6 883).
 - **API 4.0.0** : version dynamique des régions (`Literal[*REGIONS]`), `bande_prix` dans la réponse `/predict`, en-têtes de sécurité (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`), validation de longueur des champs, `km_par_an_max` lu dans les métadonnées du modèle.
 - **Application** : export JSON d'une estimation (`Télécharger cette estimation`), SHAP local et intervalle alimentés par le domaine partagé, cartes sans mutation des données d'entrée.
-- **Qualité & outillage** : **115 tests pytest** (dont parité app/API, âges 0/négatifs, récupération des marques préfixées, immutabilité des cartes, export), workflow GitHub Actions épinglé par SHA, `.editorconfig`, `.env.example`, `plans/` d'audit.
+- **Qualité & outillage** : **115 tests pytest** (dont parité app/API, âges 0/négatifs, récupération des marques préfixées, immutabilité des cartes, export), workflow GitHub Actions épinglé par SHA, `.editorconfig`, `.env.example`.
 - **Docker** : images `4.0`, `Dockerfile.api` copie le module de domaine pur `app/core/domain.py` (aucune dépendance Streamlit).
 
 ## Résultats (V4.0, vérifiés le 25/12/2026)
@@ -112,9 +112,9 @@ scripts/        scraping/ · preprocessing/ · geospatial/ · modeling/ · testi
 data/raw/       lots bruts (jamais édités à la main) · data/processed/ jeu structuré · data/reference/ villes
 models/         best_model.joblib + metrics/holdout/feature_importance + v3_evaluation.json + segment_metrics.csv
                 + residual_quantiles.json + holdout_predictions.csv + model_metadata.json + api_regions_stats.json
-reports/        figures (permutation, SHAP, prédiction vs réel, résidus) · preparation_rapport.json · analyse_prix_manquants.json · geocodage_villes.json · visual/
+reports/        figures (permutation, SHAP, prédiction vs réel, résidus) · preparation_rapport.json · analyse_prix_manquants.json · geocodage_villes.json
 tests/          pytest : données, préparation, scraper, modèle, domaine partagé, carte, géo, estimation, graphiques, API, sync, app
-docs/           rapport complet, cadrage, rapports de phase, model card, soutenance, checklist, archive V1/V2
+docs/           rapport complet, cadrage, rapports de phase, model card, soutenance, checklist
 config.yaml · requirements.txt · requirements-api.txt · Dockerfile.api/.app · docker-compose.yml · .github/workflows/ci.yml
 ```
 
@@ -124,8 +124,8 @@ config.yaml · requirements.txt · requirements-api.txt · Dockerfile.api/.app �
 - Note de cadrage : [`docs/note_cadrage.md`](docs/note_cadrage.md)
 - Model card : [`docs/modele_carte.md`](docs/modele_carte.md)
 - Soutenance 15 min : [`docs/soutenance.md`](docs/soutenance.md) · Checklist dépôt : [`docs/checklist_github.md`](docs/checklist_github.md)
-- Tutoriel express : [`TUTORIAL.md`](TUTORIAL.md) · Journal de bord : `PROGRESS.md` (V4.0 en tête) · État : `state.json`
-- Rapports de phase (collecte, description, exploration, qualité, nettoyage, variables, features) : `docs/rapport_*.md` ; versions V1/V2 dans `docs/archive/`.
+- Tutoriel express : [`TUTORIAL.md`](TUTORIAL.md)
+- Rapports de phase (collecte, description, exploration, qualité, nettoyage, variables, features) : `docs/rapport_*.md`.
 
 ## Limites
 

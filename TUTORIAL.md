@@ -52,7 +52,7 @@ Serveur Streamlit lancé sur le port 8501, puis dans un autre terminal (Chromium
 
 ```bash
 python scripts/testing/cdp_visual_test.py --base-url http://127.0.0.1:8501
-# -> 7 pages, 0 exception, 0 erreur JS, check « aucune_erreur_console » (hors favicon) ; captures dans reports/visual/
+# -> 7 pages, 0 exception, 0 erreur JS, check « aucune_erreur_console » (hors favicon) ; captures écrites dans reports/visual/
 ```
 
 ## Exemples API

@@ -1,0 +1,98 @@
+{
+  "version": "V4.0",
+  "model_name": "HistGradientBoosting (L1, log1p)",
+  "protocol": "split groupé 80/20 d'abord (anti quasi-doublons) ; CV GroupKFold 5 plis + recherche aléatoire dans le train seul ; hold-out scoré une fois ; modèle livré = ajusté sur le train (80 %).",
+  "holdout": {
+    "n": 7260,
+    "mae": 43308.439018719066,
+    "rmse": 176512.5546651183,
+    "r2": 0.2856211755040814,
+    "r2_log": 0.6295645139198238,
+    "mae_mediane_abs": 13051.53513409826,
+    "mae_baseline": 97015.53374655648,
+    "mae_par_bande_prix": [
+      {
+        "libelle": "< 100k MAD",
+        "n": 1782,
+        "mae": 20118.83381377001,
+        "mae_pct_prix_median": 29.58652031436766
+      },
+      {
+        "libelle": "100–200k MAD",
+        "n": 3230,
+        "mae": 15069.398715982801,
+        "mae_pct_prix_median": 10.612252616889297
+      },
+      {
+        "libelle": "200–350k MAD",
+        "n": 1595,
+        "mae": 32552.63664678581,
+        "mae_pct_prix_median": 13.021054658714323
+      },
+      {
+        "libelle": "350–600k MAD",
+        "n": 448,
+        "mae": 98593.88769738392,
+        "mae_pct_prix_median": 24.04728968228876
+      },
+      {
+        "libelle": "> 600k MAD",
+        "n": 205,
+        "mae": 652691.8557418851,
+        "mae_pct_prix_median": 82.09960449583461
+      }
+    ]
+  },
+  "intervalle_80": {
+    "borne_basse_offset_mad": -32122.25993915453,
+    "borne_haute_offset_mad": 51105.97640056552
+  },
+  "couverture_80_observee_holdout": 0.811,
+  "couverture_80_par_bande_holdout": [
+    {
+      "libelle": "< 100k MAD",
+      "n": 1738,
+      "couverture": 0.7998,
+      "offset_bas": -17724.38298227264,
+      "offset_haut": 25239.673047934717
+    },
+    {
+      "libelle": "100–200k MAD",
+      "n": 3418,
+      "couverture": 0.8081,
+      "offset_bas": -23787.286091139158,
+      "offset_haut": 32942.789917174356
+    },
+    {
+      "libelle": "200–350k MAD",
+      "n": 1660,
+      "couverture": 0.8247,
+      "offset_bas": -51722.21259510257,
+      "offset_haut": 83617.33108102572
+    },
+    {
+      "libelle": "350–600k MAD",
+      "n": 401,
+      "couverture": 0.8155,
+      "offset_bas": -100799.8569523296,
+      "offset_haut": 186844.36823074898
+    },
+    {
+      "libelle": "> 600k MAD",
+      "n": 43,
+      "couverture": 0.9302,
+      "offset_bas": -175426.19992391465,
+      "offset_haut": 482333.75582649093
+    }
+  ],
+  "calibration": {
+    "n": 28998,
+    "methode": "quantiles calibrés sur les résidus out-of-fold du train (GroupKFold 5), couverture mesurée sur le hold-out scellé (aucune donnée de calibration)"
+  },
+  "nb_segments": 72,
+  "fichiers": {
+    "predictions": "models/holdout_predictions.csv",
+    "quantiles": "models/residual_quantiles.json",
+    "segments": "models/segment_metrics.csv"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "source": "data/raw/lot_*.csv (lecture seule), dédoublonné par id_annonce",
+  "lignes_brutes": 50023,
+  "annonces_uniques": 48416,
+  "sans_prix_uniques": 11214,
+  "part_sans_prix_pct": 23.2,
+  "champs_renseignes_sans_prix": {
+    "annee_pct": 99.7,
+    "kilometrage_pct": 99.6,
+    "ville_pct": 100.0
+  },
+  "champs_renseignes_avec_prix": {
+    "annee_pct": 99.8,
+    "kilometrage_pct": 99.7,
+    "ville_pct": 100.0
+  },
+  "par_ville_top_volumes": [
+    {
+      "ville": "Casablanca",
+      "annonces": 13208,
+      "sans_prix": 2975,
+      "part_sans_prix_pct": 22.5
+    },
+    {
+      "ville": "Rabat",
+      "annonces": 3941,
+      "sans_prix": 1285,
+      "part_sans_prix_pct": 32.6
+    },
+    {
+      "ville": "Marrakech",
+      "annonces": 3522,
+      "sans_prix": 780,
+      "part_sans_prix_pct": 22.1
+    },
+    {
+      "ville": "Tanger",
+      "annonces": 3161,
+      "sans_prix": 705,
+      "part_sans_prix_pct": 22.3
+    },
+    {
+      "ville": "Agadir",
+      "annonces": 2955,
+      "sans_prix": 856,
+      "part_sans_prix_pct": 29.0
+    },
+    {
+      "ville": "Fès",
+      "annonces": 2727,
+      "sans_prix": 610,
+      "part_sans_prix_pct": 22.4
+    },
+    {
+      "ville": "Salé",
+      "annonces": 1617,
+      "sans_prix": 353,
+      "part_sans_prix_pct": 21.8
+    },
+    {
+      "ville": "Meknès",
+      "annonces": 1584,
+      "sans_prix": 266,
+      "part_sans_prix_pct": 16.8
+    },
+    {
+      "ville": "Kénitra",
+      "annonces": 1456,
+      "sans_prix": 277,
+      "part_sans_prix_pct": 19.0
+    },
+    {
+      "ville": "Tétouan",
+      "annonces": 1000,
+      "sans_prix": 260,
+      "part_sans_prix_pct": 26.0
+    },
+    {
+      "ville": "Oujda",
+      "annonces": 932,
+      "sans_prix": 330,
+      "part_sans_prix_pct": 35.4
+    },
+    {
+      "ville": "El Jadida",
+      "annonces": 930,
+      "sans_prix": 232,
+      "part_sans_prix_pct": 24.9
+    }
+  ],
+  "lecture": "Le prix est absent du JSON Avito (champ price.value vide), pas d'un échec de parsing : les autres champs (année, kilométrage, ville) sont renseignés dans les mêmes proportions que pour les annonces avec prix. La part de sans-prix varie fortement selon la ville (Rabat 32,6 % vs Meknès 16,8 %) : l'hypothèse MCAR (manquance complètement aléatoire) est donc écartée ; le mécanisme est au moins MAR (lié à la ville et probablement à la gamme/au vendeur, type « prix sur demande ») — hypothèse MNAR non testable sans les annonces retirées. Conséquence : le jeu structuré sous-représente les annonces sans prix affiché, surtout à Rabat et Agadir ; biais de sélection documenté, non corrigé par imputation (la cible n'est pas imputable)."
+}

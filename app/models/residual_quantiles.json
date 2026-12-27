@@ -1,0 +1,105 @@
+{
+  "sens": "residu = prix_reel - prix_predit (MAD)",
+  "protocole": "quantiles calibrés sur les résidus out-of-fold du train (GroupKFold 5), couverture mesurée sur le hold-out scellé (aucune donnée de calibration)",
+  "n_calibration": 28998,
+  "n_holdout": 7260,
+  "quantiles_mad": {
+    "p05": -55350.3201367587,
+    "p10": -32122.25993915453,
+    "p25": -12409.149623804376,
+    "p50": 10.325785833483678,
+    "p75": 15087.994830031432,
+    "p90": 51105.97640056552,
+    "p95": 103797.55463325065
+  },
+  "intervalle_80": {
+    "borne_basse_offset_mad": -32122.25993915453,
+    "borne_haute_offset_mad": 51105.97640056552
+  },
+  "bandes": [
+    {
+      "libelle": "< 100k MAD",
+      "borne_min": 0.0,
+      "borne_max": 100000.0,
+      "n_calibration": 6921,
+      "p10": -17724.38298227264,
+      "p90": 25239.673047934717,
+      "source": "bande"
+    },
+    {
+      "libelle": "100–200k MAD",
+      "borne_min": 100000.0,
+      "borne_max": 200000.0,
+      "n_calibration": 13644,
+      "p10": -23787.286091139158,
+      "p90": 32942.789917174356,
+      "source": "bande"
+    },
+    {
+      "libelle": "200–350k MAD",
+      "borne_min": 200000.0,
+      "borne_max": 350000.0,
+      "n_calibration": 6662,
+      "p10": -51722.21259510257,
+      "p90": 83617.33108102572,
+      "source": "bande"
+    },
+    {
+      "libelle": "350–600k MAD",
+      "borne_min": 350000.0,
+      "borne_max": 600000.0,
+      "n_calibration": 1637,
+      "p10": -100799.8569523296,
+      "p90": 186844.36823074898,
+      "source": "bande"
+    },
+    {
+      "libelle": "> 600k MAD",
+      "borne_min": 600000.0,
+      "borne_max": null,
+      "n_calibration": 134,
+      "p10": -175426.19992391465,
+      "p90": 482333.75582649093,
+      "source": "bande"
+    }
+  ],
+  "couverture_80_observee_holdout": 0.811,
+  "couverture_80_par_bande_holdout": [
+    {
+      "libelle": "< 100k MAD",
+      "n": 1738,
+      "couverture": 0.7998,
+      "offset_bas": -17724.38298227264,
+      "offset_haut": 25239.673047934717
+    },
+    {
+      "libelle": "100–200k MAD",
+      "n": 3418,
+      "couverture": 0.8081,
+      "offset_bas": -23787.286091139158,
+      "offset_haut": 32942.789917174356
+    },
+    {
+      "libelle": "200–350k MAD",
+      "n": 1660,
+      "couverture": 0.8247,
+      "offset_bas": -51722.21259510257,
+      "offset_haut": 83617.33108102572
+    },
+    {
+      "libelle": "350–600k MAD",
+      "n": 401,
+      "couverture": 0.8155,
+      "offset_bas": -100799.8569523296,
+      "offset_haut": 186844.36823074898
+    },
+    {
+      "libelle": "> 600k MAD",
+      "n": 43,
+      "couverture": 0.9302,
+      "offset_bas": -175426.19992391465,
+      "offset_haut": 482333.75582649093
+    }
+  ],
+  "note": "Intervalle de prédiction 80 % empirique conditionnel à la bande de prix prédite (quantiles P10–P90 des résidus out-of-fold du train, par bande)."
+}

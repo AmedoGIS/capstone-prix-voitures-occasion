@@ -1,0 +1,19 @@
+{
+  "lignes_brutes_lots": 50023,
+  "lots_scrapes": 252,
+  "annonces_uniques": 48416,
+  "lignes_structurees": 36258,
+  "colonnes_structurees": 18,
+  "regions_couvertes": 12,
+  "marques_validees": 63,
+  "prix_median_mad": 149000.0,
+  "derniere_page_collectee": 1456,
+  "villes_reference": 140,
+  "villes_geocodees": 140,
+  "lignes_geocodees": 36027,
+  "couverture_geocodage_pct": 99.36,
+  "lignes_region_manquante": 191,
+  "part_casablanca_pct": 36.2,
+  "date_collecte_max": "11/12/2026",
+  "source": "data/raw/lot_*.csv + data/processed/voitures_propres.csv (compté par build_dataset_summary.py)"
+}
